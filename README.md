@@ -15,7 +15,8 @@ Repositório dedicado à minha evolução prática em **React Native** com **Exp
 | :--- | :--- | :--- | :--- |
 | **01. Hello World** | `./01-hello-world` | Estrutura inicial com Expo, `View`, `Text`, `StyleSheet` e Flexbox | ✅ Concluído |
 | **02. Status da Loja e Turno** | `./02-status-loja` | `useState`, `TouchableOpacity`, renderização condicional e múltiplos estados | ✅ Concluído |
-| **03. Próximo passo** | `./03-...` | Em breve | 🚧 Em andamento |
+| **03. Contador de Estoque com Trava** | `./03-contador-estoque` | Estado numérico, atualização com função anterior (`prev`), limites mínimo/máximo e botões desabilitados | ✅ Concluído |
+| **04. Próximo passo** | `./04-...` | Em breve | 🚧 Em andamento |
 
 ---
 
@@ -26,6 +27,6 @@ Repositório dedicado à minha evolução prática em **React Native** com **Exp
 
 ## 🚀 Como rodar qualquer projeto localmente
 
-1. Entre na pasta do projeto desejado (ex.: `02-status-loja`):
+1. Entre na pasta do projeto desejado (ex.: `03-contador-estoque`):
    ```bash
-   cd 02-status-loja
+   cd 03-contador-estoque
